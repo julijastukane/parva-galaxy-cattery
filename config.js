@@ -29,7 +29,7 @@ window.CATTERY_CONFIG = {
   heroImage: "images/Litter_3_kittens_1.jpg",
 
   parents: {
-    henryImage: "images/family/Henry_kitten_4.jpg",
+    henryImage: "images/family/Henry_adult.jpg",
     henryPedigree: "images/Henry_pedigree.jpeg",
     galaxyImage: "images/family/Galaxy.jpg",
     galaxyPedigree: "images/family/Galaxy_pedigree.jpg"
