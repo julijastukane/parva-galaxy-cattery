@@ -58,8 +58,9 @@
     document.getElementById("footer-brand").textContent = cfg.brandName;
     document.title = `${cfg.brandName} | Scottish Fold & Straight`;
   }
-  if (cfg.contactEmail) {
-    document.getElementById("display-email").textContent = cfg.contactEmail;
+  const displayEmail = document.getElementById("display-email");
+  if (cfg.contactEmail && displayEmail) {
+    displayEmail.textContent = cfg.contactEmail;
   }
   document.getElementById("year").textContent = new Date().getFullYear();
 
