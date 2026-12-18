@@ -108,7 +108,6 @@ window.CATTERY_CONFIG = {
   // (used when googleDriveFolderId or googleDriveApiKey is empty)
   galleryDriveIds: [
     "images/Litter_3_kittens_1.jpg",
-    "images/Kitten_1_silver_fold_front.jpg",
     "images/Kitten_1_silver_fold_portrait.jpg",
     "images/Kitten_1_silver_fold_side.jpg",
     "images/Kitten_2_white_pointed_front.jpg",
