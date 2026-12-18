@@ -26,7 +26,7 @@ window.CATTERY_CONFIG = {
   // OPTION A: Direct Google Drive File IDs (no API key needed)
   // Paste the Google Drive FILE ID (or full share URL) for each slot.
   // ------------------------------------------------------------------
-  heroImage: "images/Litter_3_kittens_1.jpg",
+  heroImage: "images/Litter_basket.jpg",
 
   parents: {
     henryImage: "images/family/Henry_adult.jpg",
