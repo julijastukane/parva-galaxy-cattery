@@ -132,7 +132,8 @@
     cfg.henryKittenPhotos.forEach((photo) => {
       const fig = document.createElement("figure");
       fig.className = "captioned-photo";
-      fig.innerHTML = `<div class="gallery-item"><img src="${driveImageUrl(photo.image)}" alt="${photo.caption} as a kitten" loading="lazy" /></div><figcaption>${photo.caption}</figcaption>`;
+      fig.innerHTML = `<div class="gallery-item"><img src="${driveImageUrl(photo.image)}" alt="${photo.alt || photo.caption + " as a kitten"}" loading="lazy" /></div><figcaption>${photo.caption}</figcaption>`;
+      if (photo.position) fig.querySelector("img").style.objectPosition = photo.position;
       fig.querySelector("img").addEventListener("click", () => openLightbox(driveImageUrl(photo.image, 1600)));
       kittenGrid.appendChild(fig);
     });

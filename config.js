@@ -55,8 +55,9 @@ window.CATTERY_CONFIG = {
       colour: "SCL d 03", born: "23.11.2014", health: "HCM, PKD negative" }
   ],
 
-  // Henry and his litter brother Harry as kittens
+  // Henry and his litter brother Harry: Harry today, then both as kittens
   henryKittenPhotos: [
+    { image: "images/family/Harry_adult.jpg", caption: "Harry today, Henry's brother", alt: "Harry, Henry's brother, as an adult", position: "center 22%" },
     { image: "images/family/Henry_and_Harry.jpg", caption: "Henry & Harry" },
     { image: "images/family/Henry_kitten_4.jpg", caption: "Henry" },
     { image: "images/family/Henry_kitten_2.jpg", caption: "Henry" },
