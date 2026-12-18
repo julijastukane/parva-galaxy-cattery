@@ -31,8 +31,8 @@ window.CATTERY_CONFIG = {
   parents: {
     henryImage: "images/family/Henry_kitten_4.jpg",
     henryPedigree: "images/Henry_pedigree.jpeg",
-    galaxyImage: "",
-    galaxyPedigree: ""
+    galaxyImage: "images/family/Galaxy.jpg",
+    galaxyPedigree: "images/family/Galaxy_pedigree.jpg"
   },
 
   // Henry's ancestors: relation as described by the breeder, details from the WCF pedigrees
