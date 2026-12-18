@@ -31,7 +31,7 @@ window.CATTERY_CONFIG = {
   parents: {
     henryImage: "images/family/Henry_portrait.jpg",
     henryPedigree: "images/Henry_pedigree.jpeg",
-    galaxyImage: "images/family/Galaxy_portrait.jpg",
+    galaxyImage: "images/family/Galaxy_cat_tree.jpg",
     galaxyPedigree: "images/family/Galaxy_pedigree.jpg"
   },
 
@@ -107,6 +107,8 @@ window.CATTERY_CONFIG = {
   // (used when googleDriveFolderId or googleDriveApiKey is empty)
   galleryDriveIds: [
     "images/Litter_3_kittens_1.jpg",
+    "images/Galaxy_nursing_litter.jpg",
+    "images/family/Galaxy_portrait.jpg",
     "images/Kitten_1_silver_fold_portrait.jpg",
     "images/Kitten_1_silver_fold_side.jpg",
     "images/Kitten_2_white_pointed_front.jpg",
