@@ -398,3 +398,13 @@ input:focus, select:focus, textarea:focus {
   }
   .form-row { grid-template-columns: 1fr; }
 }
+
+.fine-print {
+  margin: 1.5rem auto 0;
+  max-width: 640px;
+  text-align: center;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.fine-print a { color: inherit; text-decoration: underline; }
