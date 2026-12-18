@@ -31,7 +31,7 @@ window.CATTERY_CONFIG = {
   parents: {
     henryImage: "images/family/Henry_adult.jpg",
     henryPedigree: "images/Henry_pedigree.jpeg",
-    galaxyImage: "images/family/Galaxy.jpg",
+    galaxyImage: "images/family/Galaxy_portrait.jpg",
     galaxyPedigree: "images/family/Galaxy_pedigree.jpg"
   },
 
