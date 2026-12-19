@@ -261,6 +261,7 @@
       // Option 1: Formspree
       if (cfg.formspreeEndpoint) {
         feedback.textContent = "Sending your inquiry...";
+        formData.append("_subject", `Kitten inquiry: ${kitten} — ${name}`);
         try {
           const res = await fetch(cfg.formspreeEndpoint, {
             method: "POST",
@@ -271,10 +272,10 @@
             form.reset();
             feedback.textContent = "Thank you! Your inquiry has been sent.";
           } else {
-            feedback.textContent = "Could not send right now. Please email us directly.";
+            feedback.textContent = "Could not send right now. Please try again in a few minutes.";
           }
         } catch {
-          feedback.textContent = "Network error. Please email us directly.";
+          feedback.textContent = "Network error. Please check your connection and try again.";
         }
         return;
       }
