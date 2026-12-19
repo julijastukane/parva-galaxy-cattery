@@ -75,10 +75,10 @@ window.CATTERY_CONFIG = {
 
   litter: [
     {
-      name: "Archi — Grey Ears",
+      name: "Archi — Black Ears",
       breed: "Scottish Straight",
       sex: "Male",
-      coat: "White body, grey ears",
+      coat: "White body, black ears and nose",
       status: "Available",
       driveImageId: "images/studio/Archi_studio.jpg"
     },
@@ -86,7 +86,7 @@ window.CATTERY_CONFIG = {
       name: "Alfy — White Ears",
       breed: "Scottish Straight Longhair (SFL 71)",
       sex: "Male",
-      coat: "White body, grey tail",
+      coat: "White body, pink nose",
       status: "Available",
       driveImageId: "images/studio/Alfy_studio.jpg"
     },
