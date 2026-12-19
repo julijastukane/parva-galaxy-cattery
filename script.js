@@ -56,7 +56,6 @@
   if (cfg.brandName) {
     document.getElementById("brand-name").textContent = cfg.brandName;
     document.getElementById("footer-brand").textContent = cfg.brandName;
-    document.title = `${cfg.brandName} | Scottish Fold & Straight`;
   }
   const displayEmail = document.getElementById("display-email");
   if (cfg.contactEmail && displayEmail) {

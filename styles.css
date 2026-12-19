@@ -432,3 +432,4 @@ input:focus, select:focus, textarea:focus {
 .boys-names span { font-size: 0.85rem; color: var(--muted); }
 .boys-actions { text-align: center; margin-top: 1.5rem; }
 .last-updated { margin-top: 1rem; font-size: 0.8rem; color: var(--muted); }
+.section-sub-de { font-size: 0.85rem; margin-top: 0.4rem; }
