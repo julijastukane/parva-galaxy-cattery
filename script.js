@@ -258,6 +258,28 @@
       const kitten = formData.get("kitten");
       const message = formData.get("message");
 
+      // Option 0: Google Sheets via Apps Script web app
+      if (cfg.sheetsEndpoint) {
+        feedback.textContent = "Sending your inquiry...";
+        const payload = new URLSearchParams({
+          name: name || "",
+          email: email || "",
+          phone: formData.get("phone") || "",
+          kitten: kitten || "",
+          message: message || "",
+          page: window.location.href
+        });
+        try {
+          // Apps Script does not send CORS headers, so the response cannot be read; a sent request counts as success.
+          await fetch(cfg.sheetsEndpoint, { method: "POST", mode: "no-cors", body: payload });
+          form.reset();
+          feedback.textContent = "Thank you! Your inquiry has been sent. We will reply by email soon.";
+        } catch {
+          feedback.textContent = "Network error. Please check your connection and try again.";
+        }
+        return;
+      }
+
       // Option 1: Formspree
       if (cfg.formspreeEndpoint) {
         feedback.textContent = "Sending your inquiry...";

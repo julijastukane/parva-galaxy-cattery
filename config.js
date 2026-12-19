@@ -22,6 +22,10 @@ window.CATTERY_CONFIG = {
   // If left empty, the contact form will open the visitor's email client via mailto:
   formspreeEndpoint: "",
 
+  // Google Sheets: URL of the Google Apps Script web app that adds each inquiry as a row
+  // (e.g. "https://script.google.com/macros/s/XXXX/exec"). Used before Formspree/mailto when set.
+  sheetsEndpoint: "",
+
   // ------------------------------------------------------------------
   // OPTION A: Direct Google Drive File IDs (no API key needed)
   // Paste the Google Drive FILE ID (or full share URL) for each slot.
