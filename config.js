@@ -24,7 +24,7 @@ window.CATTERY_CONFIG = {
 
   // Google Sheets: URL of the Google Apps Script web app that adds each inquiry as a row
   // (e.g. "https://script.google.com/macros/s/XXXX/exec"). Used before Formspree/mailto when set.
-  sheetsEndpoint: "https://script.google.com/macros/s/AKfycbwpW_Q5nrpJ7MJu5bslapNWgC6c232r8yoFElO_-KUfXZTanuPtTGPhwofNGkLB_dU_/exec",
+  sheetsEndpoint: "https://script.google.com/macros/s/AKfycbwbUO8eoifv2y5WwxcJtHYhx7WRBocYsHwctKUCRupvsabgWd_cuNt3JHoKvdp5DLXZ/exec",
 
   // ------------------------------------------------------------------
   // OPTION A: Direct Google Drive File IDs (no API key needed)
