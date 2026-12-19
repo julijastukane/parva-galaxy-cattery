@@ -95,7 +95,7 @@ window.CATTERY_CONFIG = {
       breed: "Scottish Fold",
       sex: "Male",
       coat: "Silver/grey tabby with white",
-      status: "Reserved",
+      status: "Available",
       driveImageId: "images/studio/Apollo_studio.jpg"
     }
   ],
