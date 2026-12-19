@@ -408,3 +408,27 @@ input:focus, select:focus, textarea:focus {
   color: var(--muted);
 }
 .fine-print a { color: inherit; text-decoration: underline; }
+
+.boys-figure {
+  margin: 0 auto;
+  max-width: 980px;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  cursor: zoom-in;
+}
+.boys-figure img { display: block; width: 100%; height: auto; }
+.boys-names {
+  list-style: none;
+  padding: 0;
+  margin: 1.1rem auto 0;
+  max-width: 980px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  text-align: center;
+  gap: 0.5rem;
+}
+.boys-names strong { display: block; font-family: "Cormorant Garamond", Georgia, serif; font-size: 1.5rem; font-weight: 600; }
+.boys-names span { font-size: 0.85rem; color: var(--muted); }
+.boys-actions { text-align: center; margin-top: 1.5rem; }
+.last-updated { margin-top: 1rem; font-size: 0.8rem; color: var(--muted); }

@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261219c" />
+  <link rel="stylesheet" href="styles.css?v=20261219d" />
 </head>
 <body>
   <header class="site-header">
@@ -43,6 +43,7 @@
             <a href="#litter" class="btn">View Current Litter</a>
             <a href="#contact" class="btn btn-outline">Contact About Purchase</a>
           </div>
+          <p class="last-updated">Last updated: <span class="js-last-updated"></span></p>
         </div>
         <div class="hero-media">
           <div class="image-card hero-card">
@@ -51,6 +52,28 @@
               <span>Photo coming soon</span>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Meet the Boys -->
+    <section id="boys" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Born 29.09.2026</p>
+          <h2>Meet the Boys</h2>
+          <p class="section-sub">Three brothers from Henry &times; Galaxy, raised at home with love.</p>
+        </div>
+        <figure class="boys-figure">
+          <img src="images/Litter_three_boys.jpg" alt="Alfy, Apollo and Archi lying side by side" loading="lazy" id="boys-image" />
+        </figure>
+        <ul class="boys-names">
+          <li><strong>Alfy</strong><span>White, grey tail</span></li>
+          <li><strong>Apollo</strong><span>Silver tabby, Scottish Fold</span></li>
+          <li><strong>Archi</strong><span>White, grey ears</span></li>
+        </ul>
+        <div class="boys-actions">
+          <a href="#litter" class="btn">See Each Kitten</a>
         </div>
       </div>
     </section>
@@ -269,6 +292,7 @@
     <div class="container footer-wrap">
       <p>© <span id="year"></span> <span id="footer-brand">Parva &amp; Galaxy Cattery</span> · Zurich, Switzerland</p>
       <p class="muted">WCF-registered parent lines · Scottish Fold &amp; Scottish Straight</p>
+      <p class="muted">Last updated: <span class="js-last-updated"></span></p>
     </div>
   </footer>
 
@@ -278,7 +302,7 @@
     <img id="lightbox-img" alt="Enlarged photo" />
   </div>
 
-  <script src="config.js?v=20261219c"></script>
-  <script src="script.js?v=20261219c"></script>
+  <script src="config.js?v=20261219d"></script>
+  <script src="script.js?v=20261219d"></script>
 </body>
 </html>

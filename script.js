@@ -63,6 +63,12 @@
     displayEmail.textContent = cfg.contactEmail;
   }
   document.getElementById("year").textContent = new Date().getFullYear();
+  document.querySelectorAll(".js-last-updated").forEach((el) => {
+    el.textContent = cfg.lastUpdated || "";
+    if (!cfg.lastUpdated) el.parentElement.hidden = true;
+  });
+  const boysImage = document.getElementById("boys-image");
+  if (boysImage) boysImage.addEventListener("click", () => openLightbox(boysImage.src));
 
   // Hero & Parent Images
   setImageSlot("hero-image", "hero-placeholder", cfg.heroImage, 1400);

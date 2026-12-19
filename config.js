@@ -16,6 +16,7 @@
 window.CATTERY_CONFIG = {
   // Basic site details
   brandName: "Parva & Galaxy Cattery",
+  lastUpdated: "19 December 2026", // shown in the hero and footer; change on every update
   contactEmail: "julija.stukane@gmail.com",
 
   // Optional: Formspree endpoint (e.g. "https://formspree.io/f/xxxxxxx")
