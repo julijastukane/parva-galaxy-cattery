@@ -16,7 +16,7 @@
 window.CATTERY_CONFIG = {
   // Basic site details
   brandName: "Parva & Galaxy Cattery",
-  lastUpdated: "19 December 2026", // shown in the hero and footer; change on every update
+  lastUpdated: "28 December 2026", // shown in the hero and footer; change on every update
   contactEmail: "julija.stukane@gmail.com",
 
   // Optional: Formspree endpoint (e.g. "https://formspree.io/f/xxxxxxx")
@@ -79,7 +79,7 @@ window.CATTERY_CONFIG = {
       breed: "Scottish Straight",
       sex: "Male",
       coat: "White body, black ears and nose",
-      status: "Available",
+      status: "Reserved",
       driveImageId: "images/studio/Archi_studio.jpg"
     },
     {
